@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects — Riya Kumari</title>
+    <meta
+      name="description"
+      content="Projects by Riya Kumari — Restaurant Management System, Food Rescue (deployed live), and Animated Flower Logo."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Riya Kumari</a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="skills.html" class="nav-link">Skills</a>
+          <a href="education.html" class="nav-link">Education</a>
+          <a href="experience.html" class="nav-link">Experience</a>
+          <a href="achievements.html" class="nav-link">Achievements</a>
+          <a href="projects.html" class="nav-link is-active">Projects</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="contact.html" class="btn btn-primary btn-sm hide-xs">Contact Me</a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open navigation menu"
+          >
+            <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+            <svg class="icon-close hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span>Menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav hidden" aria-label="Mobile navigation">
+        <div class="container mobile-nav-inner">
+          <a href="index.html" class="mobile-nav-link">Home</a>
+          <a href="about.html" class="mobile-nav-link">About</a>
+          <a href="skills.html" class="mobile-nav-link">Skills</a>
+          <a href="education.html" class="mobile-nav-link">Education</a>
+          <a href="experience.html" class="mobile-nav-link">Experience</a>
+          <a href="achievements.html" class="mobile-nav-link">Achievements</a>
+          <a href="projects.html" class="mobile-nav-link is-active">Projects</a>
+          <a href="contact.html" class="mobile-nav-link mobile-nav-cta">Contact Me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-banner">
+        <div class="container projects-header">
+          <div class="page-banner-inner">
+            <div class="accent-bar accent-bar-lg" aria-hidden="true"></div>
+            <p class="section-kicker">Selected Work</p>
+            <h1 class="page-title">Projects</h1>
+            <p class="page-lead">
+              Hands-on applications built with Python, Flask, SQLite, HTML, CSS, and JavaScript.
+            </p>
+          </div>
+
+          <a
+            href="https://github.com/Techie-riya"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="github-top-link"
+          >
+            <span>View on GitHub</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="section section-tinted">
+        <div class="container section-stack">
+          <div class="three-col-grid">
+            <!-- Project 1: Restaurant Management System -->
+            <article class="card project-card">
+              <div class="project-card-top">
+                <div class="visual-terminal" aria-hidden="true">
+                  <div class="terminal-head">
+                    <span>restaurant_pos.py</span>
+                    <span>Python CLI</span>
+                  </div>
+                  <div class="terminal-rows">
+                    <div class="terminal-row">
+                      <span>2x Veg Thali</span>
+                      <span>₹320.00</span>
+                    </div>
+                    <div class="terminal-row">
+                      <span>1x Cold Coffee</span>
+                      <span>₹90.00</span>
+                    </div>
+                    <div class="terminal-row terminal-discount">
+                      <span>Discount (10%)</span>
+                      <span>-₹41.00</span>
+                    </div>
+                  </div>
+                  <div class="terminal-total">
+                    <span>Total (incl. 5% GST)</span>
+                    <span class="terminal-price">₹387.45</span>
+                  </div>
+                </div>
+
+                <div class="project-info">
+                  <div class="meta-line meta-line-sm">
+                    <span>Python</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Console UI</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Billing &amp; GST</span>
+                  </div>
+                  <h2>Restaurant Management System</h2>
+                  <p>
+                    A Python console app featuring menu browsing, food search, ordering, cart
+                    management, order history, and automated billing with GST and discounts.
+                  </p>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <a
+                  href="https://github.com/Techie-riya/project.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="card-link-btn"
+                >
+                  <span>GitHub</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+
+                <button type="button" class="details-btn" data-project-id="restaurant">
+                  Details
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 2: Food Rescue -->
+            <article class="card project-card">
+              <div class="project-card-top">
+                <div class="visual-food-rescue" aria-hidden="true">
+                  <div class="visual-fr-head">
+                    <span>Food Rescue</span>
+                    <span class="visual-fr-sub">Live on Render</span>
+                  </div>
+                  <div class="visual-fr-bars">
+                    <div class="bar-gray"></div>
+                    <div class="bar-yellow"></div>
+                  </div>
+                  <div class="visual-fr-grid">
+                    <div class="fr-mini-box">
+                      <span class="fr-mini-label">Roles</span>
+                      <span class="fr-mini-val">Donor &amp; Receiver</span>
+                    </div>
+                    <div class="fr-mini-box">
+                      <span class="fr-mini-label">Feature</span>
+                      <span class="fr-mini-val">Live India Map</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="project-info">
+                  <div class="meta-line meta-line-sm">
+                    <span>Python</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Flask</span>
+                    <span aria-hidden="true">·</span>
+                    <span>SQLite</span>
+                    <span aria-hidden="true">·</span>
+                    <span>HTML/CSS/JS</span>
+                  </div>
+                  <h2>Food Rescue</h2>
+                  <p>
+                    A full-stack Flask and SQLite website built to reduce food waste by connecting
+                    surplus food donors with receivers via a live India map, deployed live.
+                  </p>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <div class="footer-links-left">
+                  <a
+                    href="https://github.com/Techie-riya/food-rescue.git"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card-link-btn"
+                  >
+                    <span>GitHub</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+
+                  <a
+                    href="https://food-rescue-1n4b.onrender.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-xs"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="2" y1="12" x2="22" y2="12"></line>
+                      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <span>Live Demo</span>
+                  </a>
+                </div>
+
+                <button type="button" class="details-btn" data-project-id="food-rescue">
+                  Details
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 3: Animated Flower Logo -->
+            <article class="card project-card">
+              <div class="project-card-top">
+                <div class="visual-flower-box" aria-hidden="true">
+                  <div class="flower-spinner">
+                    <span class="petal p0"></span>
+                    <span class="petal p45"></span>
+                    <span class="petal p90"></span>
+                    <span class="petal p135"></span>
+                    <span class="petal p180"></span>
+                    <span class="petal p225"></span>
+                    <span class="petal p270"></span>
+                    <span class="petal p315"></span>
+                    <span class="flower-core"></span>
+                  </div>
+                </div>
+
+                <div class="project-info">
+                  <div class="meta-line meta-line-sm">
+                    <span>HTML</span>
+                    <span aria-hidden="true">·</span>
+                    <span>CSS</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Keyframe Animation</span>
+                  </div>
+                  <h2>Animated Flower Logo</h2>
+                  <p>
+                    An expressive animated flower logo created purely with HTML and CSS, focusing on
+                    petal geometry, positioning, color harmony, and smooth keyframe animations.
+                  </p>
+                </div>
+              </div>
+
+              <div class="card-footer">
+                <a
+                  href="https://github.com/Techie-riya/Logo-Design.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="card-link-btn"
+                >
+                  <span>GitHub</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+
+                <button type="button" class="details-btn" data-project-id="flower-logo">
+                  Details
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="page-next-strip">
+            <a href="achievements.html" class="btn btn-outline btn-sm">← Achievements</a>
+            <a href="contact.html" class="btn btn-primary btn-sm">Next: Contact →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Riya Kumari</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="https://github.com/Techie-riya" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shared Project Details Modal -->
+    <div
+      id="detail-modal"
+      class="modal-backdrop hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-panel" id="modal-panel">
+        <div class="modal-header">
+          <div>
+            <p id="modal-kicker" class="modal-kicker"></p>
+            <h3 id="modal-title" class="modal-title"></h3>
+            <p id="modal-subtitle" class="modal-subtitle hidden"></p>
+          </div>
+          <button
+            type="button"
+            id="modal-close-btn"
+            class="modal-close-btn"
+            aria-label="Close modal"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div id="modal-media" class="modal-media hidden"></div>
+        <p id="modal-description" class="modal-description"></p>
+        <div id="modal-highlights-wrap" class="modal-highlights-wrap hidden">
+          <h4>Key Highlights</h4>
+          <ul id="modal-highlights" class="check-list"></ul>
+        </div>
+
+        <div class="modal-footer">
+          <div id="modal-meta" class="meta-line meta-line-sm"></div>
+          <div id="modal-actions" class="modal-actions"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
